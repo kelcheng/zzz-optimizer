@@ -1,9 +1,14 @@
 import { useMemo, useState } from 'react';
 import { AGENT_METAS, useApp } from '../store';
 import { useAgentContexts } from '../hooks/useBuilds';
-import { SET_BY_KEY, STAT_NAMES } from '../lib/aliases';
+import { SET_BY_KEY, SET_NAME_ORDER, STAT_NAMES } from '../lib/aliases';
+import { SetFilterDropdown } from '../components/SetFilterDropdown';
 import { scoreDisc } from '../lib/scoring';
 import type { Disc } from '../types';
+
+const ALL_SET_KEYS = new Set(SET_NAME_ORDER.map((s) => s.key));
+
+const SORTED_AGENT_METAS = [...AGENT_METAS].sort((a, b) => a.name.localeCompare(b.name));
 
 const PAGE_SIZE = 60;
 
@@ -16,9 +21,8 @@ export default function DisksPage() {
   const toggleLock = useApp((s) => s.toggleLock);
   const ctxs = useAgentContexts();
 
-  const [search, setSearch] = useState('');
   const [slots, setSlots] = useState<Set<string>>(new Set());
-  const [setFilter, setSetFilter] = useState('');
+  const [selectedSets, setSelectedSets] = useState<Set<string>>(new Set(ALL_SET_KEYS));
   const [rarityFilter, setRarityFilter] = useState('');
   const [hideTrash, setHideTrash] = useState(false);
   const [hideLocked, setHideLocked] = useState(false);
@@ -41,20 +45,12 @@ export default function DisksPage() {
 
   const filtered = useMemo(() => {
     let list = importData.discs;
-    if (setFilter) list = list.filter((d) => d.setKey === setFilter);
+    if (selectedSets.size < ALL_SET_KEYS.size) list = list.filter((d) => selectedSets.has(d.setKey));
     if (slots.size > 0) list = list.filter((d) => slots.has(d.slotKey));
     if (rarityFilter) list = list.filter((d) => d.rarity === rarityFilter);
     if (hideTrash) list = list.filter((d) => !d.trash);
     if (hideLocked) list = list.filter((d) => !d.lock);
     if (onlyBag) list = list.filter((d) => d.location === '');
-    if (search.trim()) {
-      const q = search.trim().toLowerCase();
-      list = list.filter((d) =>
-        (SET_BY_KEY[d.setKey]?.name ?? d.setKey).toLowerCase().includes(q) ||
-        (STAT_NAMES[d.mainStatKey] ?? d.mainStatKey).toLowerCase().includes(q) ||
-        String(d.uid) === q,
-      );
-    }
     const arr = [...list];
     arr.sort((a, b) => {
       if (sortBy === 'level') return b.level - a.level || (scoredAll.get(b.uid) ?? 0) - (scoredAll.get(a.uid) ?? 0);
@@ -62,7 +58,7 @@ export default function DisksPage() {
       return (scoredAll.get(b.uid) ?? 0) - (scoredAll.get(a.uid) ?? 0);
     });
     return arr;
-  }, [importData, setFilter, slots, rarityFilter, hideTrash, hideLocked, onlyBag, search, sortBy, scoredAll]);
+  }, [importData, selectedSets, slots, rarityFilter, hideTrash, hideLocked, onlyBag, sortBy, scoredAll]);
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const pageSafe = Math.min(page, pageCount - 1);
@@ -99,18 +95,12 @@ export default function DisksPage() {
       <div className="card">
         <div className="toolbar">
           <label className="small">
-            Score for{' '}
+            Agent:{' '}
             <select value={disksAgent} onChange={(e) => setDisksAgent(e.target.value)}>
-              {AGENT_METAS.map((m) => <option key={m.key} value={m.key}>{m.name}</option>)}
+              {SORTED_AGENT_METAS.map((m) => <option key={m.key} value={m.key}>{m.name}</option>)}
             </select>
           </label>
-          <input
-            type="text"
-            placeholder="Search set / main stat / uid"
-            value={search}
-            onChange={(e) => { setSearch(e.target.value); setPage(0); }}
-            style={{ width: 200 }}
-          />
+          <span className="muted small">Slot</span>
           {['1', '2', '3', '4', '5', '6'].map((s) => (
             <button
               key={s}
@@ -120,12 +110,14 @@ export default function DisksPage() {
               {s}
             </button>
           ))}
-          <select value={setFilter} onChange={(e) => { setSetFilter(e.target.value); setPage(0); }}>
-            <option value="">All sets</option>
-            {Object.values(SET_BY_KEY).sort((a, b) => a.name.localeCompare(b.name)).map((s) => (
-              <option key={s.key} value={s.key}>{s.name}</option>
-            ))}
-          </select>
+          <SetFilterDropdown
+            sets={SET_NAME_ORDER}
+            selected={selectedSets}
+            onChange={(next) => {
+              setSelectedSets(next);
+              setPage(0);
+            }}
+          />
           <select value={rarityFilter} onChange={(e) => setRarityFilter(e.target.value)}>
             <option value="">Any rank</option>
             <option>S</option><option>A</option><option>B</option>
