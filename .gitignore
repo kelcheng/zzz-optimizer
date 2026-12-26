@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.leaderboard-build/
+*.local
+.DS_Store
+fairy-export-*.json

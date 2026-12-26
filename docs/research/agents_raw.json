@@ -1,0 +1,3718 @@
+[
+ {
+  "slug": "alice",
+  "attribute": "Physical",
+  "stats60": {
+   "HP": "7673",
+   "DEF": "606",
+   "ATK": "880",
+   "CRIT Rate": "5%",
+   "CRIT DMG": "50%",
+   "PEN Ratio": "0%",
+   "Impact": "86",
+   "Anomaly Mastery": "142",
+   "Anomaly Proficiency": "118",
+   "Energy Regen": "1.2"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Fanged Metal",
+    "desc": "Best option for direct Anomaly-based Physical damage dealers, granting 10% permanent Physical DMG% from the 2-PC and 35% increased DMG against enemies inflicted by Assault by any party member for 12 seconds. DMG% bonus against enemies will be up the majority of most fights against boss-type enemies thanks to its long duration and ability to trigger from any team member, allowing a Physical-based B",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "88.84%",
+    "set": "Hormone Punk",
+    "desc": "A volatile Disc Drive option with big ups and downs depending on the encounter you're facing, your team composition and how well you play around its effect. In the case of Alice, she has big windows of damage concentrated in several key abilities, meaning that she can make good use of this set. However, due to her tendency to execute combos reliant on enemy mechanics such as dodging enemy attacks,",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency > ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency > ATK%",
+   "5": "PEN Ratio% > Physical DMG% > ATK%",
+   "6": "Anomaly Mastery"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2600 - 2900+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "750+",
+    "note": ""
+   },
+   "AP": {
+    "value": "330 - 420+",
+    "note": ""
+   },
+   "AM": {
+    "value": "184+",
+    "note": ""
+   }
+  },
+  "specialty": "Anomaly"
+ },
+ {
+  "slug": "anby-demara-soldier-0",
+  "attribute": "Electric",
+  "stats60": {
+   "HP": "7673",
+   "DEF": "612",
+   "ATK": "929",
+   "CRIT Rate": "19.4%",
+   "CRIT DMG": "50%",
+   "PEN Ratio": "0%",
+   "Impact": "93",
+   "Anomaly Mastery": "94",
+   "Anomaly Proficiency": "93",
+   "Energy Regen": "1.2"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Shadow Harmony",
+    "desc": "Aftershock and Dash Attack focused Disc Drive set that grants 15% DMG to Aftershock/Dash ATKs, 12% CRIT RATE and 12% Combat ATK when fully stacked. S0 Anby can easily fully stack this set and keep it permanantly active with no trouble making it her best Disc Drive set.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= CRIT DMG%",
+   "5": "Electric DMG% > ATK%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2800 - 3200+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "58% - 78%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "160% - 200%+",
+    "note": ""
+   }
+  },
+  "specialty": "Attack"
+ },
+ {
+  "slug": "anby-demara",
+  "name": "Anby",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "King of the Summit",
+    "desc": "New best Stun set, to be used on any Stun character in almost any team with very few exceptions. Gives 6% increased Daze on the 2-piece and up to 30% CRIT DMG for the entire squad for 15s when casting EX Specials and Chain Attacks on the condition that the equipper has 50% CRIT Rate or higher, a requirement which is easy to meet but must be ensured. Uptime on this buff is almost always easily main",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "Best generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. Generally a must-have set on any team, but be mindful of ensuring uptime on the buff.",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Proto Punk",
+    "desc": "Niche supportive set used for teams that are in the position of triggering Perfect Assists often. Grants the entire party 15% increased DMG for 10s when triggering a Perfect Assist. Typically used if an Astral Voice wielder is already on the team and the equipped Agent is in a position to trigger lots of Perfect Assists. This set's value is significantly diminished if the player isn't comfortable ",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "4",
+    "set": "Shockstar Disco",
+    "desc": "Provides the highest Daze output of any Disk Drive set in the game. However, the difference between the 4-piece effect increase in Daze is marginal compared to simply using the 2-piece effect, meaning it almost always yields better results to use a supportive set like King of the Summit or Astral Voice to buff your team further, instead of the extra Daze which only gives extra Stun windows against",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= CRIT DMG%",
+   "5": "Electric DMG% > ATK%",
+   "6": "Impact"
+  },
+  "statTargets": {
+   "Impact": {
+    "value": "169 - 190+",
+    "note": ""
+   },
+   "ATK": {
+    "value": "1700 - 2000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100% - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Stun",
+  "rarity": "A"
+ },
+ {
+  "slug": "anton",
+  "name": "Anton",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Thunder Metal",
+    "desc": "Competitive option for direct and Anomaly-based Electric damage dealers granting 10% permanent Electric DMG% from the 2-PC and 28% increased combat ATK% as long as any enemy is Shocked. This set is incredibly powerful as Shock lasts for 10 seconds baseline, giving this bonus a long duration and due to the strength of combat ATK% multiplying all a characters standard ATK stats like FLAT ATK and ATK",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "88.93%",
+    "set": "Puffer Electro",
+    "desc": "A top option for burst damage characters aiming to deal most of their damage in a short window following their Ultimate. The set grants 8% permanent PEN Ratio% from the 2-PC, 15% increased combat ATK% for 12 seconds after using an Ultimate and 20% increased Ultimate DMG from the 4P. When evaluating this set we assume you'll gain and save your damaging Ultimate for the enemy Stun window and use it ",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "85.59%",
+    "set": "Woodpecker Electro",
+    "desc": "Great option for all direct damage dealers that make use of some form of Basic ATK and EX frequently. The set grants 8% permanent CRIT RATE% from the 2-PC and a 9% increased combat ATK% buff for 6 seconds when triggering a CRIT with each a Basic Attack, Dodge Counter or EX Special Attack from the 4P. Each buff belongs to an attack type so you'll need to CRIT with each type every 6 seconds to maint",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= CRIT DMG%",
+   "5": "Electric DMG%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2300-2800+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "70-100%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "120-160%+",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Attack",
+  "rarity": "A"
+ },
+ {
+  "slug": "ben",
+  "name": "Ben",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Inferno Metal",
+    "desc": "Inferno Metal is both incredibly strong - owing to the sheer amount of CRIT Rate that it provides - and incredibly niche. Even on full Fire teams it doesn't have enough uptime to justify its use, but if running with units that have especially good Anomaly Build-up, like Yuzuha or Burnice, it can be the better pick.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Woodpecker Electro",
+    "desc": "Woodpecker Electro is Ben's best general option. It does require some degree of management by making use of Basic Attacks before EXs and Ultimates in stuns, but overall provides a solid consistent increase in damage that's up for both in and out-of-stun when properly worked around.",
+    "twos": [
+     {
+      "set": "Branch & Blade Song",
+      "recommended": true
+     },
+     {
+      "set": "Inferno Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Puffer Electro",
+    "desc": "Puffer Electro is an option reserved for Dialyn teams, as early Chains on Ben means that he is able to get its buff up early and then further extend it with his own Ultimate during stun. When running with Dialyn, it should be the optimal pick, but only with her, as the combination of low uptime and late in-stun Ultimate use generally hold it back if no Ultimate conversion is available.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Inferno Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE% (aim for 70%+) = CRIT DMG% > ATK% > Flat PEN = Flat ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= CRIT DMG%",
+   "5": "Fire DMG% = PEN Ratio%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2700 - 3600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "11500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "1400 - 2600+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50% - 60%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100% - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Fire",
+  "specialty": "Defence",
+  "rarity": "A"
+ },
+ {
+  "slug": "billy-kid",
+  "attribute": "Physical",
+  "stats60": {
+   "HP": "6907",
+   "DEF": "606",
+   "ATK": "787",
+   "CRIT Rate": "19.4%",
+   "CRIT DMG": "50%",
+   "PEN Ratio": "0%",
+   "Impact": "91",
+   "Anomaly Mastery": "92",
+   "Anomaly Proficiency": "91",
+   "Energy Regen": "1.2"
+  },
+  "sets": [
+   {
+    "score": "101.96%",
+    "set": "Woodpecker Electro",
+    "desc": "Woodpecker\u2019s Combat Attack buff is strong and it\u2019s not too difficult to maintain at least a 2 stack uptime. Crouching Fire and Rolling Shot are both Basic Attacks, not to mention the constant Dodge Counters that get used from his M2 Rolling Shots all contribute to keeping the set\u2019s buff active. When in stun, the Dodge Counter stack does drop, but this is then replaced by an EX Special\u2019s, and if we",
+    "twos": [
+     {
+      "set": "Branch & Blade Song",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "101.08%",
+    "set": "Shadow Harmony",
+    "desc": "Although Shadow Harmony is not Billy\u2019s best set, it is by far the most consistent. As he\u2019s continuously looping 360 Dash Attacks and gets much of his damage from it, this is not only great for his total output, it also makes it especially easy to sustain max buff stacks. The CRIT Rate gains are especially appreciated when it comes to building him, and the effective permanent uptime means it needs ",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "98.52%",
+    "set": "Puffer Electro",
+    "desc": "Puffer Electro is a decent option. The DMG % bonus that it provides to Ultimates isn\u2019t particularly attractive, as between Billy\u2019s Additional Ability and his Crouching state, he\u2019s already got it in spades. The Combat ATK gains however are very much appreciated, and with Agents like Dialyn enabling Ultimate use every stun, this has the potential to do better than listed here.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% = CRIT DMG%",
+   "5": "PEN Ratio >= ATK % > Physical DMG %",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2400-2800+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "70-80%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "140-160%+",
+    "note": ""
+   }
+  },
+  "specialty": "Attack"
+ },
+ {
+  "slug": "billy-starlight",
+  "name": "Billy - Starlight",
+  "stats60": {
+   "Anomaly Proficiency": "89"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Yunkui Tales",
+    "desc": "Yunkui Tales is the only real viable 4-piece set for Billy. It should be noted however, that as he's usually run into encounters with long phase transitions, there's a very real risk of this buff falling off, so be sure to use Cool Wheelies every so often to maintain it even during downtimes. The 2-piece is varied however: so long as Billy is capped out on CRIT Rate, the difference between CRIT DM",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "White Water Ballad",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Bunny in Wonderland",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE > CRIT DMG = HP% > Flat HP > Flat ATK",
+  "mainStats": {
+   "4": "CRIT Rate% = CRIT DMG% = HP%",
+   "5": "Physical DMG% > HP%",
+   "6": "HP%"
+  },
+  "statTargets": {
+   "SHEER FORCE": {
+    "value": "2200+",
+    "note": ""
+   },
+   "ATK": {
+    "value": "1800 - 2000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "18,000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "600+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "90 - 100%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "120 - 150%+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Rupture",
+  "rarity": "S"
+ },
+ {
+  "slug": "caesar",
+  "name": "Caesar",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Astral Voice",
+    "desc": "Best generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. Generally a must-have set on any team, but be mindful of ensuring uptime on the buff. If another Agent in the team already uses this set, then consider the 4P sets li",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "King of the Summit",
+      "recommended": false
+     },
+     {
+      "set": "Proto Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Proto Punk",
+    "desc": "Niche supportive set used for teams that are in the position of triggering Perfect Assists often, as well as increasing Shield potency, which makes it fit Caesar's kit perfectly. Grants the entire party 15% unconditional Shield size increase on the 2-piece, while the 4-piece gives the party 15% increased DMG for 10s when triggering a Perfect Assist. Typically used if an Astral Voice wielder is alr",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "King of the Summit",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Freedom Blues",
+    "desc": "Strong set option for Caesar when supporting teams with Physical Anomaly DPS Agents. Causes all EX Special Attacks to apply an additional 20% Anomaly Buildup Resistance reduction of the character's element (in this case Physical) for 8 seconds to all enemies hit, significantly facilitating Assault Anomaly application. This set bonus is easier to apply for Caesar than most, thanks to her EX being a",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "King of the Summit",
+      "recommended": false
+     },
+     {
+      "set": "Proto Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% = Anomaly Proficiency",
+   "5": "Physical DMG% > ATK% = PEN Ratio%",
+   "6": "Impact"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "1400 - 2000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "12000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "1000+",
+    "note": ""
+   },
+   "IMPACT": {
+    "value": "145 - 170+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "250 - 330+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "87+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50 - 60%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100 - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Defence",
+  "rarity": "S"
+ },
+ {
+  "slug": "claret",
+  "name": "Claret",
+  "stats60": {
+   "Anomaly Proficiency": "79"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Thorned Rose",
+    "desc": "Thorned Rose is made for Armorers, so it's the go-to pick for Claret, who more than meets the DEF requirements for the 4-piece effect. The 2-piece sets can vary, with Puffer Electro being best for Rina teams, but worse on those with DEF Shred. The exact performance of which will range on the team and buff saturation, but all can be valid options.",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Woodpecker Electro",
+      "recommended": false
+     },
+     {
+      "set": "Soul Rock",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE > DEF% > CRIT DMG > PEN > DEF",
+  "mainStats": {
+   "4": "CRIT Rate%",
+   "5": "PEN Ratio%",
+   "6": "DEF%"
+  },
+  "statTargets": {
+   "DEF": {
+    "value": "2300- 2600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "128,9%",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Armorer",
+  "rarity": "S"
+ },
+ {
+  "slug": "corin",
+  "name": "Corin",
+  "stats60": {
+   "Anomaly Proficiency": "96"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Puffer Electro",
+    "desc": "Puffer Electro usually falls behind other sets, but this changes if Dialyn is present on the team. With her, it is possible to always have Puffer's buff up in critical burst periods, and even maintain 100% uptime in stun despite its 12s duration by staggering Dialyn's Ultimate conversion with Decibel Ultimates.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Hormone Punk",
+    "desc": "A volatile Disc Drive option with big ups and downs depending on the encounter you're facing, your team composition and how well you play around its effect. In the case of Corin, she has big windows of damage concentrated in several key abilities, meaning that she can make good use of this set. As a matter of fact, it is the easiest to use and makes for the highest damage potential during her Stun",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate%",
+   "5": "PEN Ratio% > ATK% = Physical DMG%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2400 - 3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "70% - 80%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "140% - 160%+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Attack",
+  "rarity": "A"
+ },
+ {
+  "slug": "dialyn",
+  "name": "Dialyn",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "King of the Summit",
+    "desc": "King of the Summit is the de facto best Stunner set, so it stands that it is used on Dialyn. It is especially easy to use it on her, as she actively builds for CRIT Rate, so meeting the 50% threshold is never an issue, and the low cost EX Specials mean constant uptime. If at below 100% CRIT Rate, Woodpecker is likely the better option, otherwise use Swing Jazz.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE (until 100%) > CRIT DMG = ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "CRIT Rate%",
+   "5": "ATK% >= Physical DMG% = PEN Ratio%",
+   "6": "Energy Regen"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2400+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "80% - 100%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100%+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Stun",
+  "rarity": "S"
+ },
+ {
+  "slug": "grace-howard",
+  "name": "Grace",
+  "stats60": {
+   "Anomaly Proficiency": "116"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Thunder Metal",
+    "desc": "The raw amount of Combat Attack Thunder Metal gives makes it a contender for the strongest set on Grace. It has historically always been one of the best options in mono Shock teams, which are even more viable with Grace's potentials granting her Ablooms. It is technically also the best set to use on her even in standard Anomaly/Disorder teams, but does need effective active management so that most",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Phaethon's Melody",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "99.95%",
+    "set": "Chaos Jazz",
+    "desc": "It's among the best Disc Drive sets to increase Grace's damage. Provides 30 Anomaly Proficiency on the 2P effect, and increases Electric DMG by 15% while boosting the damage of EX Special and Assist Attacks by 20% off-field. This buff can also last while on-field for a short duration (5s with a 7.5s cooldown), which means it can be difficult to fully take advantage of, but is definitely worthwhile",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Phaethon's Melody",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency > ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency > ATK%",
+   "5": "PEN Ratio% > Electric DMG% >= ATK%",
+   "6": "Anomaly Mastery"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2300 - 3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "150 - 190+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "350 - 450+",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Anomaly",
+  "rarity": "S"
+ },
+ {
+  "slug": "harumasa",
+  "name": "Harumasa",
+  "stats60": {
+   "Anomaly Proficiency": "95"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Thunder Metal",
+    "desc": "Thunder Metal is the single highest source of ATK % out of all the Drive Discs, making it Harumasa's best option by far. It requires Shock to be active however, which limits the comps it can be used in to those with another Electric Agent. If well managed, it will outperform other sets, but if not its bonuses would fall behind that of alternatives like Hormone Punk or Shadow Harmony.",
+    "twos": [
+     {
+      "set": "Hormone Punk",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Shadow Harmony",
+      "recommended": false
+     },
+     {
+      "set": "Woodpecker Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "93.63%",
+    "set": "Shadow Harmony",
+    "desc": "Shadow Harmony does not supply as much raw Combat ATK as its alternatives in Thunder Metal and Hormone Punk, and its CRIT RATE bonuses can at times be difficult to build around (such as with Cordis Germina or Nicole), but it is the easiest set to manage while still offering significant damage gains. For most players, it will be the optimal choice, needing no real active management all the while ra",
+    "twos": [
+     {
+      "set": "Branch & Blade Song",
+      "recommended": true
+     },
+     {
+      "set": "Woodpecker Electro",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Crit Rate (until 75% in stat screen) > ATK% > Crit DMG% > Flat PEN > Flat ATK",
+  "mainStats": {
+   "4": "ATK% > Crit DMG% = Crit Rate%",
+   "5": "ATK% > Electric DMG%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2600 - 3400+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "75%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "150-190%",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Attack",
+  "rarity": "S"
+ },
+ {
+  "slug": "koleda",
+  "name": "Koleda",
+  "stats60": {
+   "Anomaly Proficiency": "96"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "King of the Summit",
+    "desc": "New best Stun set, to be used on any Stun character in almost any team with very few exceptions. Gives 6% increased Daze on the 2-piece and up to 30% CRIT DMG for the entire squad for 15s when casting EX Specials and Chain Attacks on the condition that the equipper has 50% CRIT Rate or higher, a requirement which is easy to meet but must be ensured. Uptime on this buff is almost always easily main",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "A great generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by up to 24%. Although Koleda herself isn't doing much in regards to the Quick Assists needed to sustain it, it's one of the few Stunner options that's compatible with Armorer Agents, making it the best pick for such teams.",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE > CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= CRIT DMG%",
+   "5": "Fire DMG% > ATK%",
+   "6": "Impact"
+  },
+  "statTargets": {
+   "Impact": {
+    "value": "166 - 190+",
+    "note": ""
+   },
+   "ATK": {
+    "value": "1700 - 2000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100% - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Fire",
+  "specialty": "Stun",
+  "rarity": "S"
+ },
+ {
+  "slug": "lucia",
+  "name": "Lucia",
+  "stats60": {
+   "Anomaly Proficiency": "95"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Moonlight Lullaby",
+    "desc": "Grants 20% Energy Regen on the 2-piece, and most importantly the 4-piece is the best set for every Support-class Agent. This is because it provides not only more DMG Bonus than both Proto Punk and Swing Jazz (18%), but the duration of the buff is also much longer than both of them as well (25s), while the condition is also much easier to fulfill (it only requires casting an EX Special or Ultimate)",
+    "twos": [
+     {
+      "set": "Yunkui Tales",
+      "recommended": true
+     }
+    ]
+   }
+  ],
+  "substatPriority": "HP% > HP > CRIT Rate >= CRIT DMG",
+  "mainStats": {
+   "4": "HP%",
+   "5": "HP%",
+   "6": "HP%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "1800+",
+    "note": ""
+   },
+   "HP": {
+    "value": "22000 - 24000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   }
+  },
+  "attribute": "Ether",
+  "specialty": "Support",
+  "rarity": "S"
+ },
+ {
+  "slug": "lucy",
+  "name": "Lucy",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Moonlight Lullaby",
+    "desc": "Gives 20% Energy Regen on the 2-piece, and most importantly the 4-piece is the best set for every Support-class Agent. This is because it provides not only more DMG Bonus than both Proto Punk and Swing Jazz (18%), but the duration of the buff is also much longer than both of them as well (25s), while the condition is also much easier to fulfill (it only requires casting an EX Special or Ultimate).",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Phaethon's Melody",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "Best generalist buffing set outside of Moonlight Lullaby, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. However, note that this buff may not be fully active all throughout a battle.",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Phaethon's Melody",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Swing Jazz",
+    "desc": "One of the best supportive set options. Grants the entire squad a 15% DMG increase for 12 seconds following a Chain Attack or Ultimate, which is easy to time with a Stun window for optimal buff uptime. Additionally grants 20% Energy Regen on the 2-piece to ensure EX Special uptime if necessary on the equipped character.",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Phaethon's Melody",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "ATK% (top priority until ability cap) = CRIT RATE = CRIT DMG > PEN = ATK",
+  "mainStats": {
+   "4": "ATK% > CRIT Rate%",
+   "5": "ATK%",
+   "6": "Energy Regen = ATK%"
+  },
+  "statTargets": {
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "40% - 60%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100% - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Fire",
+  "specialty": "Support",
+  "rarity": "A"
+ },
+ {
+  "slug": "lycaon",
+  "name": "Lycaon",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "King of the Summit",
+    "desc": "New best Stun set, to be used on any Stun character in almost any team with very few exceptions. Gives 6% increased Daze on the 2-piece and up to 30% CRIT DMG for the entire squad for 15s when casting EX Specials and Chain Attacks on the condition that the equipper has 50% CRIT Rate or higher, a requirement which is easy to meet but must be ensured. Uptime on this buff is almost always easily main",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "A great generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by up to 24%. It's one of the few Stunner options that's compatible with Armorer Agents, making it the best pick for such teams, especially as Lycaon is able to stack and pass on the buff with the Quick Assist trigger on his Assist Foll",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Proto Punk",
+    "desc": "Niche supportive set used for teams that are in the position of triggering Perfect Assists often. Grants the entire party 15% increased DMG for 10s when triggering a Perfect Assist. Typically used if an Astral Voice wielder is already on the team and the equipped Agent is in a position to trigger lots of Perfect Assists. This set's value is significantly diminished if the player isn't comfortable ",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "4",
+    "set": "Shockstar Disco",
+    "desc": "Provides the highest Daze output of any Disk Drive set in the game. However, the difference between the 4-piece effect increase in Daze is marginal compared to simply using the 2-piece effect, meaning it almost always yields better results to use a supportive set like King of the Summit or Astral Voice to buff your team further, instead of the extra Daze which only gives extra Stun windows against",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= CRIT DMG%",
+   "5": "Ice DMG% > ATK%",
+   "6": "Impact"
+  },
+  "statTargets": {
+   "Impact": {
+    "value": "169 - 190+",
+    "note": ""
+   },
+   "ATK": {
+    "value": "2000 - 2200+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "850+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100% - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Ice",
+  "specialty": "Stun",
+  "rarity": "S"
+ },
+ {
+  "slug": "manato",
+  "name": "Manato",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Yunkui Tales",
+    "desc": "The best option for Manato to maximize his damage during Stun. Provides HP% on the 2-piece which is perfect for him, and provides a stackable CRIT Rate up effect for up to 4% 3 times (with a total of 12%) for 15s.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT Rate = CRIT DMG > HP% > HP > ATK% > ATK",
+  "mainStats": {
+   "4": "CRIT Rate% = CRIT DMG%",
+   "5": "Fire DMG% > HP%",
+   "6": "HP%"
+  },
+  "statTargets": {
+   "SHEER FORCE": {
+    "value": "2100 - 2400+",
+    "note": ""
+   },
+   "ATK": {
+    "value": "1800+",
+    "note": ""
+   },
+   "HP": {
+    "value": "18000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "600+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "44% - 66%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "120% - 150%+",
+    "note": ""
+   }
+  },
+  "attribute": "Fire",
+  "specialty": "Rupture",
+  "rarity": "A"
+ },
+ {
+  "slug": "miyabi",
+  "name": "Miyabi",
+  "stats60": {
+   "Anomaly Proficiency": "238"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Branch & Blade Song",
+    "desc": "Disc drive set designed for Miyabi and her best choice, grants huge CRIT DMG bonuses that can be kept active at all times and a 12% CRIT RATE boost that will be up most of the time aiding Miyabi greatly. Competitive with other sets in a world where 80% CRIT RATE is achievable easily but pulls ahead further the more you're struggling with CRIT RATE.",
+    "twos": [
+     {
+      "set": "Polar Metal",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Woodpecker Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "95.22%",
+    "set": "Woodpecker Electro",
+    "desc": "A good choice considering how generic this set is. It grants Miyabi some much appreciated CRIT RATE and some semi-accessible Combat ATK%. Miyabi wont have the 4P bonus of this set fully active often but can maintain at the bare minimum 1 stack when it counts, making this set a useable option.",
+    "twos": [
+     {
+      "set": "Polar Metal",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "93.49%",
+    "set": "Polar Metal",
+    "desc": "A decent option for Miyabi owing to the unconditional 10% DMG, 20% Basic Attack DMG and reliably accessible additional 20% Basic Attack DMG when Freezing or Shattering - which Miyabi will be doing often. Has no CRIT though which will need to be made up for elsewhere in order to reach a comfortable level of Anomaly Build up.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE (Until 80%) >= CRIT DMG = ATK% > Anomaly Proficiency = ATK = PEN",
+  "mainStats": {
+   "4": "CRIT Rate% >= ATK%",
+   "5": "Ice DMG% = ATK%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2500 - 3600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "116+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "240+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "75-95%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "150-190%",
+    "note": ""
+   }
+  },
+  "attribute": "Ice",
+  "specialty": "Anomaly",
+  "rarity": "S"
+ },
+ {
+  "slug": "nangong-yu",
+  "name": "Nangong Yu",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Phaethon's Melody",
+    "desc": "Phaethon's Melody is Nangong's best set for damage purposes. As she has both high personal damage and Anomaly build-up, it's the better option - especially with the Idols team where Nangong can dilute Ether. As most damage happens in stun, EX Specials from a main-DPS and Supports can sustain this in burst periods without much active management required, but it can struggle on heavy Disorder-focuse",
+    "twos": [
+     {
+      "set": "Freedom Blues",
+      "recommended": true
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Shining Aria",
+      "recommended": false
+     },
+     {
+      "set": "Chaotic Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "1",
+    "set": "Freedom Blues",
+    "desc": "If one is struggling to consistently juggle Disorders with Nangong, Freedom Blues might be the better pick. For teams that have strict Anomaly build-up requirements or benefit greatly from fast Anomaly cycling (e.g. Miyabi or Alice), this set can make it much easier for Nangong to keep up and opens up new combo routes when well managed, functioning as a decent universal Drive Disc option.",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency > ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency",
+   "5": "Ether DMG% = ATK% > PEN Ratio%",
+   "6": "Anomaly Mastery"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2,200 - 2,500+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9,500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "750+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "280 - 350+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "173 - 211",
+    "note": ""
+   }
+  },
+  "attribute": "Ether",
+  "specialty": "Stun",
+  "rarity": "S"
+ },
+ {
+  "slug": "nekomata",
+  "name": "Nekomata",
+  "stats60": {
+   "Anomaly Proficiency": "96"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Woodpecker Electro",
+    "desc": "Always a great option for CRIT-scaling Main DPS characters who will remain on the field for extended periods of time, this Disc Drive set provides extra CRIT Rate and lots of ATK% which can be triggered using very general conditions, making this set versatile and effective.",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Puffer Electro",
+    "desc": "Puffer Electro falls behind other sets, but Dialyn can help close the gap. With her, it is possible to always have Puffer's buff up in critical burst periods, and even maintain 100% uptime in stun despite its 12s duration by staggering Dialyn's Ultimate conversion with Decibel Ultimates. A properly managed Woodpecker Electro should still come out ahead, but this can be a usable set if she's availa",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE (Until 100%) >= CRIT DMG = ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate% > CRIT DMG% = ATK%",
+   "5": "PEN Ratio% > ATK% > Physical DMG%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2500 - 3100+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "70% - 80%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "140% - 160%+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Attack",
+  "rarity": "S"
+ },
+ {
+  "slug": "nicole-demara",
+  "name": "Nicole",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Moonlight Lullaby",
+    "desc": "Gives 20% Energy Regen on the 2-piece, and most importantly the 4-piece is the best set for every Support-class Agent. This is because it provides not only more DMG Bonus than both Proto Punk and Swing Jazz (18%), but the duration of the buff is also much longer than both of them as well (25s), while the condition is also much easier to fulfill (it only requires casting an EX Special or Ultimate).",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "Best generalist buffing set outside of Moonlight Lullaby, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. However, note that this buff may not be fully active all throughout a battle.",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Swing Jazz",
+    "desc": "One of the best supportive set options. Grants the entire squad a 15% DMG increase for 12 seconds following a Chain Attack or Ultimate, which is easy to time with a Stun window for optimal buff uptime. Additionally grants 20% Energy Regen on the 2-piece to ensure EX Special uptime if necessary on the equipped character.",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency = ATK% > PEN = FLAT ATK",
+  "mainStats": {
+   "4": "ATK% = Anomaly Proficiency",
+   "5": "Ether DMG% > ATK%",
+   "6": "Energy Regen = ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2000 - 2400+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "200 - 320+",
+    "note": ""
+   }
+  },
+  "attribute": "Ether",
+  "specialty": "Support",
+  "rarity": "A"
+ },
+ {
+  "slug": "pan-yinhu",
+  "name": "Pan Yinhu",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Astral Voice",
+    "desc": "Best generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. Generally a must-have set on any team.",
+    "twos": [
+     {
+      "set": "Hormone Punk",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Proto Punk",
+    "desc": "Niche supportive set used for Agents that are in the position of triggering Perfect Assists. Grants the entire party 15% increased DMG for 10s when triggering a Perfect Assist. Typically used if an Astral Voice wielder is already on the team and the equipped Agent is in a position to trigger lots of Perfect Assists. This set's value is significantly diminished if the player isn't comfortable with ",
+    "twos": [
+     {
+      "set": "Hormone Punk",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Swing Jazz",
+    "desc": "One of the best supportive set options. Grants the entire squad a 15% DMG increase for 12 seconds following a Chain Attack or Ultimate, which is easy to time with a Stun window for optimal buff uptime. Additionally grants 20% Energy Regen on the 2-piece to ensure EX Special uptime if necessary on the equipped character, generally used if another Agent in the squad already uses Astral Voice.",
+    "twos": [
+     {
+      "set": "Hormone Punk",
+      "recommended": true
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "ATK%/Flat ATK (until 3000 ATK) > CRIT Rate = CRIT DMG > PEN",
+  "mainStats": {
+   "4": "CRIT Rate% = CRIT DMG% > ATK%",
+   "5": "Physical DMG% > ATK%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Note": {
+    "value": "Pan Yinhu is a very low-cost Agent, as he only needs to meet his 3000 ATK requirement. Other than that, if you wish to optimize build him for damage with as much CRIT as possible",
+    "note": "."
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Defence",
+  "rarity": "A"
+ },
+ {
+  "slug": "piper",
+  "name": "Piper",
+  "stats60": {
+   "Anomaly Proficiency": "118"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Fanged Metal",
+    "desc": "Best option for direct Anomaly-based Physical damage dealers, granting 10% permanent Physical DMG% from the 2-PC and 35% increased DMG against enemies inflicted by Assault by any party member for 12 seconds. DMG% bonus against enemies will be up the majority of most fights against boss-type enemies thanks to its long duration and ability to trigger from any team member, allowing a Physical-based B",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency",
+   "5": "PEN Ratio% = ATK% = Physical DMG%",
+   "6": "Anomaly Mastery"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2500-2800+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "150+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "350 - 450+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Anomaly",
+  "rarity": "A"
+ },
+ {
+  "slug": "pulchra",
+  "name": "Pulchra",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "King of the Summit",
+    "desc": "New best Stun set, to be used on any Stun character in almost any team with very few exceptions. Gives 6% increased Daze on the 2-piece and up to 30% CRIT DMG for the entire squad for 15s when casting EX Specials and Chain Attacks on the condition that the equipper has 50% CRIT Rate or higher, a requirement which is easy to meet but must be ensured. Uptime on this buff is almost always easily main",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "Best generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. Generally a must-have set on any team, but be mindful of ensuring uptime on the buff.",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Proto Punk",
+    "desc": "Niche supportive set used for teams that are in the position of triggering Perfect Assists often. Grants the entire party 15% increased DMG for 10s when triggering a Perfect Assist. Typically used if an Astral Voice wielder is already on the team and the equipped Agent is in a position to trigger lots of Perfect Assists. This set's value is significantly diminished if the player isn't comfortable ",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "4",
+    "set": "Shockstar Disco",
+    "desc": "Provides the highest Daze output of any Disk Drive set in the game. However, the difference between the 4-piece effect increase in Daze is marginal compared to simply using the 2-piece effect, meaning it almost always yields better results to use a supportive set like King of the Summit or Astral Voice to buff your team further, instead of the extra Daze which only gives extra Stun windows against",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Profiency > ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency",
+   "5": "ATK% = Physical DMG%",
+   "6": "Impact"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "1800 - 2200+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "850+",
+    "note": ""
+   },
+   "IMPACT": {
+    "value": "169 - 189+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "250 - 300+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "92+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50 - 60%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100 - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Stun",
+  "rarity": "A"
+ },
+ {
+  "slug": "rina",
+  "name": "Rina",
+  "stats60": {
+   "Anomaly Proficiency": "92"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Moonlight Lullaby",
+    "desc": "Gives 20% Energy Regen on the 2-piece, and most importantly the 4-piece is the best set for every Support-class Agent. This is because it provides not only more DMG Bonus than both Proto Punk and Swing Jazz (18%), but the duration of the buff is also much longer than both of them as well (25s), while the condition is also much easier to fulfill (it only requires casting an EX Special or Ultimate).",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency = CRIT Rate = ATK% > CRIT DMG > PEN > FLAT ATK",
+  "mainStats": {
+   "4": "ATK% = Anomaly Proficiency = CRIT Rate",
+   "5": "PEN Ratio%",
+   "6": "Energy Regen"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2000 - 2600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "200 - 300",
+    "note": ""
+   },
+   "PEN RATIO": {
+    "value": "38% - 72%",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Support",
+  "rarity": "S"
+ },
+ {
+  "slug": "robin",
+  "name": "Robin",
+  "sets": [
+   {
+    "score": null,
+    "set": "Bunny in Wonderland",
+    "desc": "Bunny in Wonderland is the best-in-slot option for Robin because the ramping damage bonus is both easy to achieve and the longest lasting available buff set for her. It it also easier to reach her HP requirements. 2PC Yunkui is the best because it further reduces the hunt for HP substats and the usual alternative to supportive Agents being Energy Regen doesn't help Robin because she doesn't need E",
+    "twos": [
+     {
+      "set": "Yunkui Tales",
+      "recommended": true
+     }
+    ]
+   }
+  ],
+  "substatPriority": "HP% (until 26000 Initial HP) > Flat HP (Until 26000 Initial HP) > Crit Rate = Crit DMG",
+  "mainStats": {
+   "4": "HP%",
+   "5": "HP%",
+   "6": "Impact% > HP%"
+  },
+  "statTargets": {
+   "HP": {
+    "value": "26000+",
+    "note": ""
+   },
+   "CRIT Rate": {
+    "value": "30%+",
+    "note": ""
+   },
+   "CRIT Damage": {
+    "value": "50%+",
+    "note": ""
+   },
+   "Defense": {
+    "value": "1,200+",
+    "note": ""
+   },
+   "ATK": {
+    "value": "1,900+",
+    "note": ""
+   }
+  },
+  "attribute": "Ether",
+  "specialty": "Defence",
+  "rarity": "S"
+ },
+ {
+  "slug": "seth",
+  "name": "Seth",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Astral Voice",
+    "desc": "New best support set. The buff is triggered off Quick Assists and can be stacked multiple times - if you can stack it 2 times, it already beats Swing Jazz (by 1%, but hey!), and if you can also get a third stack, it puts the set ahead of Swing Jazz (24% vs 15%).",
+    "twos": [
+     {
+      "set": "Swing Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Swing Jazz",
+    "desc": "Great set for Supports aiming to support direct damage dealers or Anomaly characters that do not require the buff from Freedom Blues. Grants the entire squad a 15% DMG increase for 12 seconds following a Chain Attack or Ultimate. Almost always activated via a Chain Attack which perfectly buffs all allies right before the team's largest damage window during stun.",
+    "twos": [
+     {
+      "set": "Hormone Punk",
+      "recommended": true
+     },
+     {
+      "set": "Proto Punk",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Proto Punk",
+    "desc": "Powerful supportive alternative or addition to Swing Jazz especially for agents that possess a shield within their kit. Increases the size of all Shields provided by the wearer by 15% and also provides a 15% damage increase for 10 seconds when any squad member triggers a Defensive Assist or Evasive Assist.",
+    "twos": [
+     {
+      "set": "Swing Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "4",
+    "set": "Freedom Blues",
+    "desc": "Solid supportive set for Seth when supporting Shock Anomaly characters or Disorder teams that capitalize on these effects. It causes all EX Special Attacks to apply an additional 20% Anomaly Buildup Resistance reduction of the character's element (Electric) for 8 seconds to all enemies hit. Although this debuff does suffer some lower returns due to overlapping with Seth's Additional Ability, it re",
+    "twos": [
+     {
+      "set": "Swing Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "ATK% > Anomaly Proficiency > ATK > PEN",
+  "mainStats": {
+   "4": "ATK% >= Anomaly Proficiency",
+   "5": "ATK% >= Electric DMG%",
+   "6": "Energy Regen = Anomaly Mastery"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2600 - 3200+",
+    "note": ""
+   },
+   "HP": {
+    "value": "11000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "900+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "200 - 300+",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Defence",
+  "rarity": "A"
+ },
+ {
+  "slug": "soldier-11",
+  "name": "Soldier 11",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Puffer Electro",
+    "desc": "Puffer Electro is the ideal set to use when Dialyn is on the team. With her, one of Soldier 11's Chain Attacks can be converted into an Ultimate at the start of a combo, then her Decibel Ultimate can be used later on in the combo, ensuring full 4-piece uptime in stuns. Without Dialyn though, it suffers, as Soldier 11 is highly dependent on double Chain Attacks (if she were to normally open with a ",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Inferno Metal",
+      "recommended": false
+     },
+     {
+      "set": "Dawn's Bloom",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "98.82%",
+    "set": "Woodpecker Electro",
+    "desc": "Woodpecker Electro is a solid all-rounder option for Soldier 11. She's constantly doing Basic Attacks and in the out of stun period, and Dodge Counters are frequent (especially as it no longer interrupts her Basic Attack string) which means it can have decent uptime. It does have some issues though, namely that Fire Assault - her counter - does not trigger a stack, and the high Energy cost for her",
+    "twos": [
+     {
+      "set": "Puffer Electro",
+      "recommended": true
+     },
+     {
+      "set": "Inferno Metal",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Dawn's Bloom",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "98.75%",
+    "set": "Dawn's Bloom",
+    "desc": "With Soldier 11's potentials giving her so much damage on her enhanced Basic 5, Dawn's Bloom turns out to not be that bad a set to use. It isn't that the set is particularly good, as Soldier 11 has plenty of DMG Bonus saturation already and has a high EX Special Energy cost, making it somewhat annoying to manage the 4-piece, but compared to other sets - like Woodpecker Electro - its consistent DMG",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Inferno Metal",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG > ATK% > Anomaly Proficiency > PEN > ATK",
+  "mainStats": {
+   "4": "CRIT Rate% >= ATK% >= CRIT DMG%",
+   "5": "PEN Ratio% >= ATK% > Fire DMG%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2800 - 3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "80%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "140%+",
+    "note": ""
+   }
+  },
+  "attribute": "Fire",
+  "specialty": "Attack",
+  "rarity": "S"
+ },
+ {
+  "slug": "soukaku",
+  "name": "Soukaku",
+  "stats60": {
+   "Anomaly Proficiency": "96"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Freedom Blues",
+    "desc": "Best supportive set for supports aiming to increase Anomaly damage of characters of their same element. Particularly useful for Soukaku due to her amazing Anomaly application and tendency to belong in Ice teams (such as Miyabi's). Causes all EX Special Attacks to apply a 20% Anomaly Buildup Resistance reduction to the same element as the wearer for 8 seconds to all enemies hit. This set is a huge ",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Moonlight Lullaby",
+    "desc": "Gives 20% Energy Regen on the 2-piece, and most importantly the 4-piece is the best set for every Support-class Agent. This is because it provides not only more DMG Bonus than both Proto Punk and Swing Jazz (18%), but the duration of the buff is also much longer than both of them as well (25s), while the condition is also much easier to fulfill (it only requires casting an EX Special or Ultimate).",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Astral Voice",
+    "desc": "Best generalist buffing set outside of Moonlight Lullaby, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. However, note that this buff may not be fully active all throughout a battle.",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "ATK% (top priority until ability cap) = CRIT RATE = CRIT DMG > PEN = ATK",
+  "mainStats": {
+   "4": "ATK% > CRIT Rate%",
+   "5": "ATK% > Ice DMG%",
+   "6": "Energy Regen = ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2777",
+    "note": "- 2500 (Lvl 6 Core Passive)"
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "50% - 60%+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100% - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Ice",
+  "specialty": "Support",
+  "rarity": "A"
+ },
+ {
+  "slug": "sunbringer",
+  "name": "Sunbringer",
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Monument of the Star",
+    "desc": "Monument of the Star is the best option for Sunbringer because Defense Ignore as a whole scales better the more an Agent has and Sunbringer has 20% Defense Ignore in her kit. Woodpecker Electro makes it much easier to reach CRIT Rate thresholds, which is especially important owing to how highly Laceration DMG scales. Infernal Metal's Fire Damage Bonus can be more impactful if already possessing en",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Inferno Metal",
+      "recommended": false
+     },
+     {
+      "set": "Thorned Rose",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "95.34%",
+    "set": "Thorned Rose",
+    "desc": "Thorned Rose 4PC is not recommended for Sunbringer because it lacks the Defense Ignore that Monument of the Star has. It's alternative path of offering CRIT Rate bonus when reaching Defense thresholds is not as strong as 20% Defense Ignore.",
+    "twos": [
+     {
+      "set": "Inferno Metal",
+      "recommended": true
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE > DEF% > CRIT DMG > PEN > DEF",
+  "mainStats": {
+   "4": "CRIT Rate%",
+   "5": "Fire DMG%",
+   "6": "DEF%"
+  },
+  "statTargets": {
+   "DEF": {
+    "value": "2300-2600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "8000+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "200% in Combat",
+    "note": ""
+   }
+  },
+  "attribute": "Fire",
+  "specialty": "Armorer",
+  "rarity": "S"
+ },
+ {
+  "slug": "trigger",
+  "name": "Trigger",
+  "stats60": {
+   "Anomaly Proficiency": "95"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "King of the Summit",
+    "desc": "New best Stun set, to be used on any Stun character in almost any team with very few exceptions. Gives 6% increased Daze on the 2-piece and up to 30% CRIT DMG for the entire squad for 15s when casting EX Specials and Chain Attacks on the condition that the equipper has 50% CRIT Rate or higher, a requirement which is easy to meet but must be ensured. Uptime on this buff is almost always easily main",
+    "twos": [
+     {
+      "set": "Shockstar Disco",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "A great generalist Support set, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by up to 24%. It's one of the few Stunner options that's compatible with Armorer Agents, making it the best pick for such teams, especially as Trigger is able to stack and pass on the buff with the Quick Assist trigger on both her EX Sp",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Proto Punk",
+    "desc": "Niche supportive set used for teams that are in the position of triggering Perfect Assists often. Grants the entire party 15% increased DMG for 10s when triggering a Perfect Assist. Typically used if an Astral Voice wielder is already on the team and the equipped Agent is in a position to trigger lots of Perfect Assists. This set's value is significantly diminished if the player isn't comfortable ",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Shockstar Disco",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "4",
+    "set": "Shockstar Disco",
+    "desc": "Provides the highest Daze output of any Disk Drive set in the game. However, the difference between the 4-piece effect increase in Daze is marginal compared to simply using the 2-piece effect, meaning it almost always yields better results to use a supportive set like King of the Summit or Astral Voice to buff your team further, instead of the extra Daze which only gives extra Stun windows against",
+    "twos": [
+     {
+      "set": "King of the Summit",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE >= CRIT DMG > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "CRIT Rate%",
+   "5": "Electric DMG% > ATK%",
+   "6": "Impact"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "1700 - 2200+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "750+",
+    "note": ""
+   },
+   "IMPACT": {
+    "value": "162 - 186 +",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "60 - 90%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "100 - 120%+",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Stun",
+  "rarity": "S"
+ },
+ {
+  "slug": "ukinami-yuzuha",
+  "name": "Yuzuha",
+  "stats60": {
+   "Anomaly Proficiency": "93"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Moonlight Lullaby",
+    "desc": "Gives 20% Energy Regen on the 2-piece, and most importantly the 4-piece is the best set for every Support-class Agent. This is because it provides not only more DMG Bonus than both Proto Punk and Swing Jazz (18%), but the duration of the buff is also much longer than both of them as well (25s), while the condition is also much easier to fulfill (it only requires casting an EX Special or Ultimate).",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "Best generalist buffing set outside of Moonlight Lullaby, providing a useful 10% ATK on the 2-piece but most importantly buffing DMG dealt by characters entering the field via Quick Assists by upwards of 24%, the biggest buff provided by Disc Drives in the game. However, note that this buff may not be fully active all throughout a battle.",
+    "twos": [
+     {
+      "set": "Phaethon's Melody",
+      "recommended": true
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": false
+     },
+     {
+      "set": "Freedom Blues",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "ATK% > ATK (until 3000) > Anomaly Proficiency > PEN",
+  "mainStats": {
+   "4": "ATK% >= Anomaly Proficiency",
+   "5": "ATK% >= PEN Ratio%",
+   "6": "Anomaly Mastery = ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "11000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "200+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "171",
+    "note": ""
+   }
+  },
+  "attribute": "Physical",
+  "specialty": "Support",
+  "rarity": "S"
+ },
+ {
+  "slug": "velina",
+  "name": "Velina",
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Wuthering Salon",
+    "desc": "Wuthering Salon is the made specifically for Velina, and its bonuses come far ahead of any other alternative so it's the pick. As she needs ER to max out her Core Passive, any 2-piece effect that provides it is ideal.",
+    "twos": [
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": true
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency > ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency",
+   "5": "PEN Ratio% > Wind DMG% > ATK%",
+   "6": "Energy Regen"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2400 - 2600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "750+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "330 - 420+",
+    "note": ""
+   },
+   "Energy Regen": {
+    "value": "2.88",
+    "note": ""
+   }
+  },
+  "attribute": "Wind",
+  "specialty": "Anomaly",
+  "rarity": "S"
+ },
+ {
+  "slug": "yanagi",
+  "name": "Yanagi",
+  "stats60": {
+   "Anomaly Proficiency": "114"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Chaos Jazz",
+    "desc": "A strong all-rounder option for Yanagi, being useful both in Disorder and Wind teams. As Yanagi's EX Special is what'll be triggering most of her Polarity Disorders, the carry-on DMG % bonus when swapping into her means its often up in full for much of her burst. Although some active management is needed, it's far easier than other specialised options, like Thunder Metal, and remains a competitive",
+    "twos": [
+     {
+      "set": "Freedom Blues",
+      "recommended": true
+     },
+     {
+      "set": "Feathered Fate",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "1",
+    "set": "Feathered Fate",
+    "desc": "Feathered Fate is a strong universal, no maintenance option for Yanagi. Given that her Disorders scale heavily with Anomaly Proficiency, between both its 2-piece and 4-piece effects, this set's unconditional increase is welcome. She cannot benefit from the Attribute Anomaly DMG increase, but it can still be her best-in-slot option for Disorder teams, and the lack of need for active management make",
+    "twos": [
+     {
+      "set": "Freedom Blues",
+      "recommended": true
+     },
+     {
+      "set": "Chaos Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "1",
+    "set": "Freedom Blues",
+    "desc": "If running Yanagi on Wind teams, then Freedom Blues is her best option. Although it may not direclty buff her damage like Chaos Jazz and Feathered Fate do, the increase to Anomaly Buildup can lead to more Vortexes in a fight, being a greater increase to the team's total damage than boosting Polarity Disorders (given its low multipliers on Windswept). It isn't as great an option for Disorder teams,",
+    "twos": [
+     {
+      "set": "Chaos Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Feathered Fate",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Thunder Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "Anomaly Proficiency > ATK% > PEN = ATK",
+  "mainStats": {
+   "4": "Anomaly Proficiency",
+   "5": "PEN Ratio% >= Electric DMG% > ATK%",
+   "6": "Anomaly Mastery > ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2600 - 3400+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "148 - 190+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "350 - 450+",
+    "note": ""
+   }
+  },
+  "attribute": "Electric",
+  "specialty": "Anomaly",
+  "rarity": "S"
+ },
+ {
+  "slug": "ye-shunguang",
+  "attribute": "Physical",
+  "stats60": {
+   "HP": "7673",
+   "DEF": "606",
+   "ATK": "938",
+   "CRIT Rate": "19.4%",
+   "CRIT DMG": "50%",
+   "PEN Ratio": "0%",
+   "Impact": "83",
+   "Anomaly Mastery": "94",
+   "Anomaly Proficiency": "93",
+   "Energy Regen": "1.2"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "White Water Ballad",
+    "desc": "White Water Ballad is Ye Shunguang's dedicated set, giving a respectable 10% Combat ATK and, most importantly, up to 20% CRIT Rate. No other set would come close to its raw stat value, and with Ye Shunguang able to maintain full uptime of its 4-piece effect, it's the obvious best choice. It can also make building her either a lot easier or harder (depending on whether the W-Engine has CRIT Rate ma",
+    "twos": [
+     {
+      "set": "Branch & Blade Song",
+      "recommended": true
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Fanged Metal",
+      "recommended": false
+     },
+     {
+      "set": "Woodpecker Electro",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT DMG = CRIT Rate > ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "ATK% > CRIT DMG%",
+   "5": "PEN Ratio% = ATK%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "600+",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "180 - 200%+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "max. 50%",
+    "note": ""
+   }
+  },
+  "specialty": "Attack"
+ },
+ {
+  "slug": "yixuan",
+  "name": "Yixuan",
+  "stats60": {
+   "Anomaly Proficiency": "90"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Yunkui Tales",
+    "desc": "The best (and frankly only) option that should be considered on Yixuan. Provides HP% on the 2-piece which is perfect for her, and provides a stackable CRIT Rate up effect for up to 4% 3 times (with a total of 12%) for 15s. At max stacks, it also increases Sheer DMG by 10%. A perfect Disc Drive set for her which boosts all of the stats she desires.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT Rate = CRIT DMG > HP% > ATK% > Flat HP",
+  "mainStats": {
+   "4": "CRIT DMG% = CRIT Rate%",
+   "5": "Ether DMG% > HP%",
+   "6": "HP%"
+  },
+  "statTargets": {
+   "SHEER FORCE": {
+    "value": "2100 - 2400",
+    "note": ""
+   },
+   "ATK": {
+    "value": "1800 - 2000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "16,000 - 18,000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "600+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "80 - 90%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "140 - 160%",
+    "note": ""
+   }
+  },
+  "attribute": "Ether",
+  "specialty": "Rupture",
+  "rarity": "S"
+ },
+ {
+  "slug": "zhao",
+  "name": "Zhao",
+  "stats60": {
+   "Anomaly Proficiency": "96"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Bunny in Wonderland",
+    "desc": "Bunny in Wonderland is easily Zhao's best-in-slot pick. Its triggering criteria is the easiest to meet, with either EX Special use or Perfect Assists, and while it does need to ramp up, the 18% DMG bonus it gives is teamwide and stacks last long enough that it's easy enough to maintain them. The 2-piece HP effect is also a nice to have, making it easier to meet Zhao's steep HP thresholds.",
+    "twos": [
+     {
+      "set": "Yunkui Tales",
+      "recommended": true
+     },
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": false
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Astral Voice",
+    "desc": "Astral Voice is an alternative for Zhao. She can provide Quick Assists with multiple skills, like her Assist Follow-Up, EX Special and on Ether Veil activations, giving a handy way to apply the buff to a damage dealer. It isn't perfect, as her slow attacks and high Energy cost on EX Special means she cannot single handedly maintain 3 stacks, but with some planning it's possible to get decent enoug",
+    "twos": [
+     {
+      "set": "Moonlight Lullaby",
+      "recommended": true
+     },
+     {
+      "set": "Swing Jazz",
+      "recommended": true
+     },
+     {
+      "set": "Yunkui Tales",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "HP% (Until 27000 Initial HP) > Flat HP (Until 27000 Initial HP) > Crit Rate = Crit DMG",
+  "mainStats": {
+   "4": "HP%",
+   "5": "HP%",
+   "6": "Energy Regen"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "1900+",
+    "note": ""
+   },
+   "HP": {
+    "value": "25000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Crit Rate": {
+    "value": "30%+",
+    "note": ""
+   },
+   "Crit DMG": {
+    "value": "50%+",
+    "note": ""
+   }
+  },
+  "attribute": "Ice",
+  "specialty": "Defence",
+  "rarity": "S"
+ },
+ {
+  "slug": "zhu-yuan",
+  "name": "Zhu Yuan",
+  "stats60": {
+   "Anomaly Proficiency": "92"
+  },
+  "sets": [
+   {
+    "score": "1",
+    "set": "Chaotic Metal",
+    "desc": "Competitive option for CRIT-based Ether DPS characters, granting 10% permanent Ether DMG% from the 2P and 20% CRIT DMG from the 4P. The 4P Bonus also gives a stacking buff, granting 5.5% CRIT DMG any time Corruption deals damage stacking up to 6 times and lasting 8 seconds - with the duration refreshing every new stack. The total bonus of the 4P comes out at 53% CRIT DMG under ideal circumstances.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Dawn's Bloom",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "2",
+    "set": "Puffer Electro",
+    "desc": "Puffer is a particularly strong set, but one that's reliant on a specific teammate: Dialyn. Its Combat Attack bonuses are comparable to Woodpecker's 2-stack, with the added bonus of providing Ultimate DMG %, but its 12s duration meant it never lasted for a whole stun period, and getting enough Decibels for Ultimates every stun was often unsustainable. If Dialyn is present though, this fixes both p",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Chaotic Metal",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "3",
+    "set": "Woodpecker Electro",
+    "desc": "Always a great option for CRIT-scaling Main DPS characters who will remain on the field for extended periods of time, this Disc Drive set provides extra CRIT Rate and lots of ATK% which can be triggered using very general conditions, making this set versatile and effective.",
+    "twos": [
+     {
+      "set": "Branch & Blade Song",
+      "recommended": true
+     },
+     {
+      "set": "Chaotic Metal",
+      "recommended": false
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Dawn's Bloom",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE = CRIT DMG = ATK% > PEN > ATK",
+  "mainStats": {
+   "4": "CRIT DMG% = CRIT Rate%",
+   "5": "ATK% > Ether DMG% = PEN Ratio%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "3000+",
+    "note": ""
+   },
+   "HP": {
+    "value": "9500+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "60% - 70%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "160% - 180%+",
+    "note": ""
+   }
+  },
+  "attribute": "Ether",
+  "specialty": "Attack",
+  "rarity": "S"
+ },
+ {
+  "slug": "prydwen_miyabi",
+  "name": "Miyabi",
+  "stats60": {
+   "Anomaly Proficiency": "238"
+  },
+  "sets": [
+   {
+    "score": "100.00%",
+    "set": "Branch & Blade Song",
+    "desc": "Disc drive set designed for Miyabi and her best choice, grants huge CRIT DMG bonuses that can be kept active at all times and a 12% CRIT RATE boost that will be up most of the time aiding Miyabi greatly. Competitive with other sets in a world where 80% CRIT RATE is achievable easily but pulls ahead further the more you're struggling with CRIT RATE.",
+    "twos": [
+     {
+      "set": "Polar Metal",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Woodpecker Electro",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "95.22%",
+    "set": "Woodpecker Electro",
+    "desc": "A good choice considering how generic this set is. It grants Miyabi some much appreciated CRIT RATE and some semi-accessible Combat ATK%. Miyabi wont have the 4P bonus of this set fully active often but can maintain at the bare minimum 1 stack when it counts, making this set a useable option.",
+    "twos": [
+     {
+      "set": "Polar Metal",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     }
+    ]
+   },
+   {
+    "score": "93.49%",
+    "set": "Polar Metal",
+    "desc": "A decent option for Miyabi owing to the unconditional 10% DMG, 20% Basic Attack DMG and reliably accessible additional 20% Basic Attack DMG when Freezing or Shattering - which Miyabi will be doing often. Has no CRIT though which will need to be made up for elsewhere in order to reach a comfortable level of Anomaly Build up.",
+    "twos": [
+     {
+      "set": "Woodpecker Electro",
+      "recommended": true
+     },
+     {
+      "set": "Astral Voice",
+      "recommended": false
+     },
+     {
+      "set": "Hormone Punk",
+      "recommended": false
+     },
+     {
+      "set": "Branch & Blade Song",
+      "recommended": false
+     },
+     {
+      "set": "Puffer Electro",
+      "recommended": false
+     }
+    ]
+   }
+  ],
+  "substatPriority": "CRIT RATE (Until 80%) >= CRIT DMG = ATK% > Anomaly Proficiency = ATK = PEN",
+  "mainStats": {
+   "4": "CRIT Rate% >= ATK%",
+   "5": "Ice DMG% = ATK%",
+   "6": "ATK%"
+  },
+  "statTargets": {
+   "ATK": {
+    "value": "2500 - 3600+",
+    "note": ""
+   },
+   "HP": {
+    "value": "10000+",
+    "note": ""
+   },
+   "DEF": {
+    "value": "800+",
+    "note": ""
+   },
+   "Anomaly Mastery": {
+    "value": "116+",
+    "note": ""
+   },
+   "Anomaly Proficiency": {
+    "value": "240+",
+    "note": ""
+   },
+   "CRIT RATE": {
+    "value": "75-95%",
+    "note": ""
+   },
+   "CRIT DMG": {
+    "value": "150-190%",
+    "note": ""
+   }
+  },
+  "attribute": "Ice",
+  "specialty": "Anomaly",
+  "rarity": "S"
+ }
+]
