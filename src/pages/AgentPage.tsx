@@ -24,8 +24,6 @@ export default function AgentPage({ agentKey }: { agentKey: string }) {
   const [expanded, setExpanded] = useState<number>(0);
   const [opts, setOpts] = useState<OptimizerOptions>({
     agentKey,
-    excludeTrash: true,
-    includeLocked: true,
     keepCurrent: false,
     excludeEquippedOthers: false,
     fourSetFilter: [],
@@ -213,8 +211,6 @@ export default function AgentPage({ agentKey }: { agentKey: string }) {
           <div className="card">
             <h2 style={{ marginTop: 0 }}>Optimize</h2>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
-              <label className="check small"><input type="checkbox" checked={opts.excludeTrash} onChange={(e) => setOpts({ ...opts, excludeTrash: e.target.checked })} /> exclude 🗑 trash</label>
-              <label className="check small"><input type="checkbox" checked={opts.includeLocked} onChange={(e) => setOpts({ ...opts, includeLocked: e.target.checked })} /> allow 🔒 locked</label>
               <label className="check small"><input type="checkbox" checked={opts.keepCurrent} onChange={(e) => setOpts({ ...opts, keepCurrent: e.target.checked })} /> keep current</label>
               <label className="check small"><input type="checkbox" checked={opts.excludeEquippedOthers} onChange={(e) => setOpts({ ...opts, excludeEquippedOthers: e.target.checked })} /> exclude others' equipped</label>
             </div>

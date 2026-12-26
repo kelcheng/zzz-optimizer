@@ -57,8 +57,6 @@ export function parseFairyExport(raw: unknown): { data?: FairyExport; error?: Im
       rarity,
       mainStatKey: String(dd.mainStatKey ?? ''),
       location: String(dd.location ?? ''),
-      lock: Boolean(dd.lock),
-      trash: Boolean(dd.trash),
       substats: subs.map((s) => ({
         key: String(s.key ?? ''),
         upgrades: Number(s.upgrades ?? 0),
@@ -99,7 +97,6 @@ export function parseFairyExport(raw: unknown): { data?: FairyExport; error?: Im
       modification: Number(ww.modification ?? 0),
       phase: Number(ww.phase ?? 1),
       location: String(ww.location ?? ''),
-      lock: Boolean(ww.lock),
       id: String(ww.id ?? ''),
       uid: Number(ww.uid ?? 0),
     });

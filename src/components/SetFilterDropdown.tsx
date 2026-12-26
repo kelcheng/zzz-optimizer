@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { setIconUrl } from '../lib/setIcons';
 
 export interface SetFilterDropdownProps {
   sets: Array<{ key: string; name: string }>;
@@ -69,6 +70,7 @@ export function SetFilterDropdown({ sets, selected, onChange }: SetFilterDropdow
                     onChange(next);
                   }}
                 />
+                {setIconUrl(s.key) && <img src={setIconUrl(s.key)} alt="" className="set-icon" />}
                 {s.name}
               </label>
             ))}

@@ -31,8 +31,6 @@ interface AppState {
   setRoute: (r: Route) => void;
   importText: (name: string, text: string) => boolean;
   clearImport: () => void;
-  toggleTrash: (uid: number) => void;
-  toggleLock: (uid: number) => void;
   applyBuild: (agentKey: string, result: OptimizerResult) => void;
   setScoring: (s: Partial<ScoringSettings>) => void;
   setDisksAgent: (key: string) => void;
@@ -83,28 +81,6 @@ export const useApp = create<AppState>()(
 
       clearImport: () =>
         set({ importData: null, importName: '', importSummary: null, importError: null, route: { page: 'import' } }),
-
-      toggleTrash: (uid) => {
-        const data = get().importData;
-        if (!data) return;
-        set({
-          importData: {
-            ...data,
-            discs: data.discs.map((d) => (d.uid === uid ? { ...d, trash: !d.trash } : d)),
-          },
-        });
-      },
-
-      toggleLock: (uid) => {
-        const data = get().importData;
-        if (!data) return;
-        set({
-          importData: {
-            ...data,
-            discs: data.discs.map((d) => (d.uid === uid ? { ...d, lock: !d.lock } : d)),
-          },
-        });
-      },
 
       applyBuild: (agentKey, result) => {
         const data = get().importData;

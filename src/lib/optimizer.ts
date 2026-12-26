@@ -58,8 +58,6 @@ export function runOptimizer(
   // ---- 1. Slot pools.
   const pools: SlotPool[] = SLOT_KEYS.map((slot) => {
     let pool = input.discs.filter((d) => d.slotKey === slot);
-    if (options.excludeTrash) pool = pool.filter((d) => !d.trash);
-    if (!options.includeLocked) pool = pool.filter((d) => !d.lock);
     if (options.minLevel > 0) pool = pool.filter((d) => d.level >= options.minLevel);
     if (options.excludeEquippedOthers) pool = pool.filter((d) => d.location === '' || d.location === ctx.meta.key);
 

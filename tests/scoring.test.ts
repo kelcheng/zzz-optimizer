@@ -17,8 +17,6 @@ function disc(partial: Partial<Disc>): Disc {
     rarity: 'S',
     mainStatKey: 'hp',
     location: '',
-    lock: false,
-    trash: false,
     substats: [
       { key: 'crit_', upgrades: 1 },
       { key: 'atk_', upgrades: 1 },
@@ -133,8 +131,6 @@ describe('optimizer', () => {
     }
     const options: OptimizerOptions = {
       agentKey: 'Miyabi',
-      excludeTrash: true,
-      includeLocked: true,
       keepCurrent: false,
       excludeEquippedOthers: false,
       fourSetFilter: ['WoodpeckerElectro'],

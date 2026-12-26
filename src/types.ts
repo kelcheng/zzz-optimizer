@@ -14,8 +14,6 @@ export interface Disc {
   rarity: Rarity;
   mainStatKey: string;
   location: string; // agent key the disc is equipped on ('' = bag)
-  lock: boolean;
-  trash: boolean;
   substats: SubStat[];
 }
 
@@ -43,7 +41,6 @@ export interface WEngine {
   modification: number;
   phase: number;
   location: string;
-  lock: boolean;
   id: string;
   uid: number;
 }
@@ -154,10 +151,6 @@ export interface DiscScore {
 
 export interface OptimizerOptions {
   agentKey: string;
-  /** Exclude discs marked trash. */
-  excludeTrash: boolean;
-  /** Locked discs are still usable (they're just protected in-game). */
-  includeLocked: boolean;
   /** Keep the agent's currently equipped discs fixed. */
   keepCurrent: boolean;
   /** Exclude discs equipped on other agents. */
