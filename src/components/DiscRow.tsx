@@ -1,6 +1,6 @@
 import type { AgentContext } from '../lib/scoring';
 import { STAT_NAMES, SET_BY_KEY } from '../lib/aliases';
-import { mainStatValue, subRollValue } from '../lib/statValues';
+import { mainStatValue, formatStatValue, subStatValue } from '../lib/statValues';
 import type { Disc, ScoringSettings } from '../types';
 
 export function DiscRow({
@@ -47,11 +47,10 @@ export function DiscRow({
         {subs.map((s) => {
           const w = ctx.weights.sub[s.key] ?? 0;
           const cls = w >= 90 ? 'hot' : w > 0 ? 'warm' : 'cold';
-          const val = subRollValue(s.key, disc.rarity) * s.upgrades;
+          const val = subStatValue(s.key, disc.rarity, s.upgrades);
           return (
             <span key={s.key} className={`chip ${cls}`}>
-              {STAT_NAMES[s.key] ?? s.key} {val.toFixed(s.key.endsWith('_') ? 1 : 0)}
-              {s.key.endsWith('_') ? '%' : ''} +{s.upgrades}
+              {STAT_NAMES[s.key] ?? s.key} +{s.upgrades}: {formatStatValue(s.key, val)}
             </span>
           );
         })}

@@ -4,6 +4,7 @@ import { useAgentContexts } from '../hooks/useBuilds';
 import { SET_BY_KEY, SET_NAME_ORDER, STAT_NAMES } from '../lib/aliases';
 import { SetFilterDropdown } from '../components/SetFilterDropdown';
 import { scoreDisc } from '../lib/scoring';
+import { formatStatValue, mainStatValue, subStatValue } from '../lib/statValues';
 import type { Disc } from '../types';
 
 const ALL_SET_KEYS = new Set(SET_NAME_ORDER.map((s) => s.key));
@@ -254,12 +255,15 @@ function DiscTableRow({
       <td>{SET_BY_KEY[disc.setKey]?.name ?? disc.setKey}</td>
       <td>{disc.slotKey}</td>
       <td>{disc.rarity}+{disc.level}</td>
-      <td>{STAT_NAMES[disc.mainStatKey] ?? disc.mainStatKey}</td>
+      <td>
+        {STAT_NAMES[disc.mainStatKey] ?? disc.mainStatKey}{' '}
+        <b>{formatStatValue(disc.mainStatKey, mainStatValue(disc.mainStatKey, disc.rarity, disc.level))}</b>
+      </td>
       <td>
         <span className="sub-chips">
           {disc.substats.filter((s) => s.key).map((s) => (
             <span key={s.key} className="chip">
-              {STAT_NAMES[s.key] ?? s.key}{s.upgrades > 0 ? ` +${s.upgrades}` : ''}
+              {STAT_NAMES[s.key] ?? s.key} +{s.upgrades}: {formatStatValue(s.key, subStatValue(s.key, disc.rarity, s.upgrades))}
             </span>
           ))}
         </span>

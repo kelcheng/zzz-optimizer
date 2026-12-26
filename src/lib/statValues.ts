@@ -13,6 +13,21 @@ export function subRollValue(key: string, rarity: Rarity): number {
   return TABLE.subRoll[key]?.[rarity] ?? 0;
 }
 
+/**
+ * Display value of a substat: `upgrades` from ZOD exports already counts the
+ * initial roll (a +0 disc has upgrades=1), so the in-game value is roll × upgrades.
+ */
+export function subStatValue(key: string, rarity: Rarity, upgrades: number): number {
+  return subRollValue(key, rarity) * upgrades;
+}
+
+/** Format a stat value for display: % suffix for percent stats, trimmed decimals. */
+export function formatStatValue(key: string, value: number): string {
+  const rounded = Math.round(value * 100) / 100;
+  const s = Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(2).replace(/0$/, '');
+  return isFlatStat(key) ? s : s + '%';
+}
+
 /** Max enhancement level for a rarity. */
 export function maxLevel(rarity: Rarity): number {
   return rarity === 'S' ? 15 : rarity === 'A' ? 12 : 9;
