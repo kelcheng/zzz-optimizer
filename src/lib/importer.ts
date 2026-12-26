@@ -1,7 +1,18 @@
 import type { Character, Disc, FairyExport, Rarity, SlotKey, WEngine } from '../types';
+import { SET_BY_KEY } from './aliases';
 
 export interface ImportError {
   message: string;
+}
+
+/** Case/space-insensitive map of every known set key, so casing variants in exports still match. */
+const CANON_SET_KEYS: Record<string, string> = Object.fromEntries(
+  Object.keys(SET_BY_KEY).map((k) => [k.toLowerCase(), k]),
+);
+
+function normalizeSetKey(raw: string): string {
+  const compact = raw.replace(/[^a-zA-Z]/g, '').toLowerCase();
+  return CANON_SET_KEYS[compact] ?? CANON_SET_KEYS[raw.toLowerCase()] ?? raw;
 }
 
 function isRarity(v: unknown): v is Rarity {
@@ -40,7 +51,7 @@ export function parseFairyExport(raw: unknown): { data?: FairyExport; error?: Im
     const subs = Array.isArray(dd.substats) ? (dd.substats as Record<string, unknown>[]) : [];
     discs.push({
       uid: Number(dd.uid ?? Math.random() * 1e9),
-      setKey: String(dd.setKey ?? ''),
+      setKey: normalizeSetKey(String(dd.setKey ?? '')),
       slotKey: slotKey as SlotKey,
       level: Number(dd.level ?? 0),
       rarity,

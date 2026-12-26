@@ -12,6 +12,14 @@ const SORTED_AGENT_METAS = [...AGENT_METAS].sort((a, b) => a.name.localeCompare(
 
 const PAGE_SIZE = 60;
 
+type SortKey = 'set' | 'slot' | 'rank' | 'main' | 'value';
+
+const RARITY_RANK: Record<string, number> = { S: 3, A: 2, B: 1 };
+
+function rankScore(d: Disc): number {
+  return (RARITY_RANK[d.rarity] ?? 0) * 100 + d.level;
+}
+
 export default function DisksPage() {
   const importData = useApp((s) => s.importData)!;
   const scoring = useApp((s) => s.scoring);
@@ -27,8 +35,19 @@ export default function DisksPage() {
   const [hideTrash, setHideTrash] = useState(false);
   const [hideLocked, setHideLocked] = useState(false);
   const [onlyBag, setOnlyBag] = useState(false);
-  const [sortBy, setSortBy] = useState<'value' | 'level' | 'set'>('value');
+  const [sortKey, setSortKey] = useState<SortKey>('value');
+  const [sortDir, setSortDir] = useState<'asc' | 'desc'>('desc');
   const [page, setPage] = useState(0);
+
+  const clickSort = (key: SortKey) => {
+    if (key === sortKey) {
+      setSortDir(sortDir === 'desc' ? 'asc' : 'desc');
+    } else {
+      setSortKey(key);
+      setSortDir(key === 'set' || key === 'main' ? 'asc' : 'desc');
+    }
+    setPage(0);
+  };
 
   const ctx = ctxs.get(disksAgent);
   const ownedAgentKeys = useMemo(
@@ -52,13 +71,31 @@ export default function DisksPage() {
     if (hideLocked) list = list.filter((d) => !d.lock);
     if (onlyBag) list = list.filter((d) => d.location === '');
     const arr = [...list];
+    const dir = sortDir === 'asc' ? 1 : -1;
     arr.sort((a, b) => {
-      if (sortBy === 'level') return b.level - a.level || (scoredAll.get(b.uid) ?? 0) - (scoredAll.get(a.uid) ?? 0);
-      if (sortBy === 'set') return a.setKey.localeCompare(b.setKey) || (scoredAll.get(b.uid) ?? 0) - (scoredAll.get(a.uid) ?? 0);
-      return (scoredAll.get(b.uid) ?? 0) - (scoredAll.get(a.uid) ?? 0);
+      let r = 0;
+      switch (sortKey) {
+        case 'set':
+          r = (SET_BY_KEY[a.setKey]?.name ?? a.setKey).localeCompare(SET_BY_KEY[b.setKey]?.name ?? b.setKey);
+          break;
+        case 'slot':
+          r = Number(a.slotKey) - Number(b.slotKey);
+          break;
+        case 'rank':
+          r = rankScore(a) - rankScore(b);
+          break;
+        case 'main':
+          r = (STAT_NAMES[a.mainStatKey] ?? a.mainStatKey).localeCompare(STAT_NAMES[b.mainStatKey] ?? b.mainStatKey);
+          break;
+        case 'value':
+          r = (scoredAll.get(a.uid) ?? -1) - (scoredAll.get(b.uid) ?? -1);
+          break;
+      }
+      if (r === 0) r = (scoredAll.get(a.uid) ?? -1) - (scoredAll.get(b.uid) ?? -1);
+      return r * dir;
     });
     return arr;
-  }, [importData, selectedSets, slots, rarityFilter, hideTrash, hideLocked, onlyBag, sortBy, scoredAll]);
+  }, [importData, selectedSets, slots, rarityFilter, hideTrash, hideLocked, onlyBag, sortKey, sortDir, scoredAll]);
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const pageSafe = Math.min(page, pageCount - 1);
@@ -125,14 +162,6 @@ export default function DisksPage() {
           <label className="check small"><input type="checkbox" checked={hideTrash} onChange={(e) => setHideTrash(e.target.checked)} /> hide 🗑</label>
           <label className="check small"><input type="checkbox" checked={hideLocked} onChange={(e) => setHideLocked(e.target.checked)} /> hide 🔒</label>
           <label className="check small"><input type="checkbox" checked={onlyBag} onChange={(e) => setOnlyBag(e.target.checked)} /> bag only</label>
-          <label className="small">
-            sort{' '}
-            <select value={sortBy} onChange={(e) => setSortBy(e.target.value as typeof sortBy)}>
-              <option value="value">value</option>
-              <option value="level">level</option>
-              <option value="set">set</option>
-            </select>
-          </label>
           <span className="muted small">{filtered.length.toLocaleString()} disks</span>
         </div>
 
@@ -140,12 +169,12 @@ export default function DisksPage() {
           <thead>
             <tr>
               <th></th>
-              <th>Set</th>
-              <th>Slot</th>
-              <th>Rank/Lvl</th>
-              <th>Main stat</th>
+              <SortHeader label="Set" col="set" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
+              <SortHeader label="Slot" col="slot" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
+              <SortHeader label="Rank/Lvl" col="rank" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
+              <SortHeader label="Main stat" col="main" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
               <th>Substats</th>
-              <th title={`Value for ${ctx?.meta.name ?? ''}`}>Value</th>
+              <SortHeader label={`Value${ctx ? ` (${ctx.meta.name})` : ''}`} col="value" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
               <th>Best fits (all agents)</th>
               <th>On</th>
             </tr>
@@ -170,6 +199,32 @@ export default function DisksPage() {
         </div>
       </div>
     </div>
+  );
+}
+
+function SortHeader({
+  label,
+  col,
+  sortKey,
+  sortDir,
+  onClick,
+}: {
+  label: string;
+  col: SortKey;
+  sortKey: SortKey;
+  sortDir: 'asc' | 'desc';
+  onClick: (key: SortKey) => void;
+}) {
+  const active = sortKey === col;
+  return (
+    <th
+      className={'sortable' + (active ? ' active' : '')}
+      onClick={() => onClick(col)}
+      title="Click to sort"
+    >
+      {label}{' '}
+      <span className="sort-arrow">{active ? (sortDir === 'desc' ? '▼' : '▲') : ''}</span>
+    </th>
   );
 }
 
