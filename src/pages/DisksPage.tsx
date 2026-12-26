@@ -13,12 +13,12 @@ const SORTED_AGENT_METAS = [...AGENT_METAS].sort((a, b) => a.name.localeCompare(
 
 const PAGE_SIZE = 60;
 
-type SortKey = 'set' | 'slot' | 'rank' | 'main' | 'value';
+type SortKey = 'set' | 'slot' | 'rank' | 'level' | 'main' | 'mainVal' | 'value';
 
 const RARITY_RANK: Record<string, number> = { S: 3, A: 2, B: 1 };
 
 function rankScore(d: Disc): number {
-  return (RARITY_RANK[d.rarity] ?? 0) * 100 + d.level;
+  return RARITY_RANK[d.rarity] ?? 0;
 }
 
 export default function DisksPage() {
@@ -85,14 +85,21 @@ export default function DisksPage() {
         case 'rank':
           r = rankScore(a) - rankScore(b);
           break;
+        case 'level':
+          r = a.level - b.level;
+          break;
         case 'main':
           r = (STAT_NAMES[a.mainStatKey] ?? a.mainStatKey).localeCompare(STAT_NAMES[b.mainStatKey] ?? b.mainStatKey);
+          break;
+        case 'mainVal':
+          r =
+            mainStatValue(a.mainStatKey, a.rarity, a.level) - mainStatValue(b.mainStatKey, b.rarity, b.level);
           break;
         case 'value':
           r = (scoredAll.get(a.uid) ?? -1) - (scoredAll.get(b.uid) ?? -1);
           break;
       }
-      if (r === 0) r = (scoredAll.get(a.uid) ?? -1) - (scoredAll.get(b.uid) ?? -1);
+      if (r === 0 && sortKey !== 'value') r = (scoredAll.get(a.uid) ?? -1) - (scoredAll.get(b.uid) ?? -1);
       return r * dir;
     });
     return arr;
@@ -172,8 +179,10 @@ export default function DisksPage() {
               <th></th>
               <SortHeader label="Set" col="set" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
               <SortHeader label="Slot" col="slot" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
-              <SortHeader label="Rank/Lvl" col="rank" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
+              <SortHeader label="Rank" col="rank" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
+              <SortHeader label="Lvl" col="level" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
               <SortHeader label="Main stat" col="main" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
+              <SortHeader label="Main value" col="mainVal" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
               <th>Substats</th>
               <SortHeader label={`Value${ctx ? ` (${ctx.meta.name})` : ''}`} col="value" sortKey={sortKey} sortDir={sortDir} onClick={clickSort} />
               <th>Best fits (all agents)</th>
@@ -254,9 +263,10 @@ function DiscTableRow({
       </td>
       <td>{SET_BY_KEY[disc.setKey]?.name ?? disc.setKey}</td>
       <td>{disc.slotKey}</td>
-      <td>{disc.rarity}+{disc.level}</td>
+      <td>{disc.rarity}</td>
+      <td>+{disc.level}</td>
+      <td>{STAT_NAMES[disc.mainStatKey] ?? disc.mainStatKey}</td>
       <td>
-        {STAT_NAMES[disc.mainStatKey] ?? disc.mainStatKey}{' '}
         <b>{formatStatValue(disc.mainStatKey, mainStatValue(disc.mainStatKey, disc.rarity, disc.level))}</b>
       </td>
       <td>
