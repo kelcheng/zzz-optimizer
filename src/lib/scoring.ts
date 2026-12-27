@@ -207,7 +207,8 @@ export function bestSetPattern(
   sv: SetViability,
   settings: ScoringSettings,
 ): { pattern: SetPattern; score: number } {
-  const counts: Record<string, number> = {};
+  // Null-prototype: disc setKeys come from user import files.
+  const counts: Record<string, number> = Object.create(null);
   for (const d of discs) counts[d.setKey] = (counts[d.setKey] ?? 0) + 1;
   let best: { pattern: SetPattern; score: number } = { pattern: { four: null, twos: [] }, score: 0 };
   for (const p of enumerateSetPatterns(counts)) {
@@ -219,7 +220,7 @@ export function bestSetPattern(
 
 /** Aggregate panel stats (approximate: level-60 base + disc mains + disc subs + 2pc flats). */
 export function aggregateStats(discs: Disc[], ctx: AgentContext): Record<string, number> {
-  const stats: Record<string, number> = {
+  const stats: Record<string, number> = Object.assign(Object.create(null), {
     hp: ctx.base.hp,
     atk: ctx.base.atk,
     def: ctx.base.def,
@@ -230,7 +231,7 @@ export function aggregateStats(discs: Disc[], ctx: AgentContext): Record<string,
     anomMas_: 0,
     impact_: 100,
     enerRegen_: 1.2,
-  };
+  });
   for (const d of discs) {
     const m = mainStatValue(d.mainStatKey, d.rarity, d.level);
     stats[d.mainStatKey] = (stats[d.mainStatKey] ?? 0) + m;
@@ -239,7 +240,7 @@ export function aggregateStats(discs: Disc[], ctx: AgentContext): Record<string,
       stats[s.key] = (stats[s.key] ?? 0) + subRollValue(s.key, d.rarity) * s.upgrades;
     }
   }
-  const counts: Record<string, number> = {};
+  const counts: Record<string, number> = Object.create(null);
   for (const d of discs) counts[d.setKey] = (counts[d.setKey] ?? 0) + 1;
   for (const [setKey, c] of Object.entries(counts)) {
     const bonus = SET_TWO_PIECE_STATS[setKey];

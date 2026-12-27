@@ -1,14 +1,13 @@
 import type { Character, Disc, FairyExport, Rarity, SlotKey, WEngine } from '../types';
-import { SET_BY_KEY } from './aliases';
+import { SET_BY_KEY, STAT_NAMES } from './aliases';
 
 export interface ImportError {
   message: string;
 }
 
-/** Case/space-insensitive map of every known set key, so casing variants in exports still match. */
-const CANON_SET_KEYS: Record<string, string> = Object.fromEntries(
-  Object.keys(SET_BY_KEY).map((k) => [k.toLowerCase(), k]),
-);
+/** Case/space-insensitive map of every known set key, so casing variants in exports still match. Null-prototype: keys come from user files. */
+const CANON_SET_KEYS: Record<string, string> = Object.create(null);
+for (const k of Object.keys(SET_BY_KEY)) CANON_SET_KEYS[k.toLowerCase()] = k;
 
 function normalizeSetKey(raw: string): string {
   const compact = raw.replace(/[^a-zA-Z]/g, '').toLowerCase();
@@ -48,6 +47,8 @@ export function parseFairyExport(raw: unknown): { data?: FairyExport; error?: Im
     const slotKey = String(dd.slotKey ?? '');
     if (!['1', '2', '3', '4', '5', '6'].includes(slotKey)) continue;
     const rarity: Rarity = isRarity(dd.rarity) ? dd.rarity : 'S';
+    let mainStatKey = String(dd.mainStatKey ?? '');
+    if (mainStatKey && !Object.hasOwn(STAT_NAMES, mainStatKey)) mainStatKey = '';
     const subs = Array.isArray(dd.substats) ? (dd.substats as Record<string, unknown>[]) : [];
     discs.push({
       uid: Number(dd.uid ?? Math.random() * 1e9),
@@ -55,12 +56,14 @@ export function parseFairyExport(raw: unknown): { data?: FairyExport; error?: Im
       slotKey: slotKey as SlotKey,
       level: Number(dd.level ?? 0),
       rarity,
-      mainStatKey: String(dd.mainStatKey ?? ''),
+      mainStatKey,
       location: String(dd.location ?? ''),
-      substats: subs.map((s) => ({
-        key: String(s.key ?? ''),
-        upgrades: Number(s.upgrades ?? 0),
-      })),
+      substats: subs.map((s) => {
+        let key = String(s.key ?? '');
+        // Unknown stat names are not rollable in-game; treat them as empty slots.
+        if (key && !Object.hasOwn(STAT_NAMES, key)) key = '';
+        return { key, upgrades: Number(s.upgrades ?? 0) };
+      }),
     });
   }
 

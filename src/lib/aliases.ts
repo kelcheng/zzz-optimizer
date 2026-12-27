@@ -3,7 +3,10 @@ import setsData from '../data/sets.json';
 
 export const SETS: SetEffect[] = setsData as SetEffect[];
 
-export const SET_BY_KEY: Record<string, SetEffect> = Object.fromEntries(SETS.map((s) => [s.key, s]));
+export const SET_BY_KEY: Record<string, SetEffect> = Object.assign(
+  Object.create(null),
+  Object.fromEntries(SETS.map((s) => [s.key, s])),
+);
 
 /**
  * Flat panel-stat bonuses granted by 2-piece set effects (parsed from Prydwen text).
