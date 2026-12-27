@@ -60,11 +60,14 @@ export default function DisksPage() {
   useEffect(() => {
     const el = barRef.current;
     if (!el) return;
-    const sync = () => document.documentElement.style.setProperty('--toolbar-h', `${el.offsetHeight + 4}px`);
+    const sync = () => document.documentElement.style.setProperty('--toolbar-h', `${el.offsetHeight}px`);
     sync();
     const ro = new ResizeObserver(sync);
     ro.observe(el);
-    return () => ro.disconnect();
+    return () => {
+      ro.disconnect();
+      document.documentElement.style.removeProperty('--toolbar-h');
+    };
   }, []);
 
   const ctx = ctxs.get(disksAgent);
@@ -266,6 +269,16 @@ function SortHeader({
   );
 }
 
+/** Vertical column of filled dots (0–5) marking substat enhancement stacks. */
+function SubDots({ n }: { n: number }) {
+  if (n <= 0) return null;
+  return (
+    <span className="sub-dots" title={`+${n}`}>
+      {Array.from({ length: Math.min(n, 5) }, (_, i) => <i key={i} />)}
+    </span>
+  );
+}
+
 function SetName({ setKey }: { setKey: string }) {
   const name = SET_BY_KEY[setKey]?.name ?? setKey;
   const icon = setIconUrl(setKey);
@@ -300,7 +313,14 @@ function DiscTableRow({
         const s = subOf(disc, c);
         return (
           <td key={c} className="sub-cell">
-            {s ? `+${s.upgrades - 1}: ${formatStatValue(c, s.value)}` : ''}
+            {s ? (
+              <>
+                <SubDots n={s.upgrades - 1} />
+                {formatStatValue(c, s.value)}
+              </>
+            ) : (
+              ''
+            )}
           </td>
         );
       })}

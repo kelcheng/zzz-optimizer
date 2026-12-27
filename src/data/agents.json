@@ -2684,7 +2684,7 @@
   {
     "key": "Soldier0Anby",
     "slug": "anby-demara-soldier-0",
-    "name": "Soldier0Anby",
+    "name": "Soldier 0 - Anby",
     "attribute": "Electric",
     "specialty": "Attack",
     "rarity": "S",
@@ -3066,7 +3066,7 @@
   {
     "key": "YeShunguang",
     "slug": "ye-shunguang",
-    "name": "YeShunguang",
+    "name": "Ye Shunguang",
     "attribute": "Physical",
     "specialty": "Attack",
     "rarity": "S",

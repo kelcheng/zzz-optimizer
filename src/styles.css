@@ -38,6 +38,7 @@ a:hover { text-decoration: underline; }
   gap: 4px;
   position: sticky;
   top: 0;
+  left: 0;
   height: 100vh;
 }
 
@@ -67,6 +68,8 @@ a:hover { text-decoration: underline; }
 .nav-btn.active { background: var(--bg3); color: var(--cyan); font-weight: 600; }
 
 .content { flex: 1; padding: 22px 26px; max-width: 1500px; }
+/* The disk table is very wide: let that page grow instead of clipping */
+.content:has(.disk-table) { max-width: none; }
 
 h1 { font-size: 22px; margin: 0 0 14px; }
 h2 { font-size: 16px; margin: 20px 0 8px; color: var(--cyan); }
@@ -114,7 +117,7 @@ label.check { display: inline-flex; gap: 6px; align-items: center; margin-right:
 
 table { border-collapse: collapse; width: 100%; }
 th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; font-size: 13px; vertical-align: middle; }
-th { color: var(--dim); font-weight: 600; position: sticky; top: var(--toolbar-h, 0px); background: var(--bg2); cursor: pointer; user-select: none; }
+th { color: var(--dim); font-weight: 600; cursor: pointer; user-select: none; }
 tr:hover td { background: rgba(255, 255, 255, 0.02); }
 
 .tag {
@@ -184,9 +187,20 @@ tr:hover td { background: rgba(255, 255, 255, 0.02); }
 
 .set-icon { width: 20px; height: 20px; vertical-align: -5px; margin-right: 6px; }
 .disk-table { font-size: 12.5px; }
+.disk-table th { position: sticky; top: var(--toolbar-h, 0px); z-index: 30; background: var(--bg2); }
 .disk-table td, .disk-table th { padding: 5px 6px; white-space: nowrap; }
-.disk-table td.set-name { white-space: normal; min-width: 150px; }
+.disk-table td.set-name { white-space: nowrap; min-width: 210px; }
 .disk-table td.sub-cell { font-variant-numeric: tabular-nums; color: var(--dim); }
+
+/* vertical 0–5 dot indicator left of substat values */
+.sub-dots {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 1.5px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.sub-dots i { display: block; width: 4px; height: 4px; border-radius: 50%; background: var(--cyan); }
 .stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
 .kv { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; padding: 2px 0; border-bottom: 1px dashed var(--line); }
 .kv b { color: var(--yellow); font-variant-numeric: tabular-nums; }
